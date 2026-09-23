@@ -321,8 +321,9 @@ function enhanceMenu(menu: HTMLElement): void {
         toggleGroup(group)
       })
     }
-    // Default: collapsed
-    collapseGroup(group)
+    // Default: expanded — collapsing with display:none triggers React
+    // to see an empty menu and destroy the sub-menu entirely.
+    expandGroup(group)
   }
 
   enhanced = true
