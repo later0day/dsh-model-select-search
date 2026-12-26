@@ -5,7 +5,7 @@
  * @module dsh-model-select-search
  */
 import type { Context } from '@deepseek-ai/cordis'
-import z from 'schemastery'
+import z from '@deepseek-ai/schemastery'
 
 export const name = 'dsh-model-select-search'
 export const inject: string[] = []

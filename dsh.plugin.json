@@ -7,6 +7,6 @@
     "dsh": ">=0.1.2-rc.1"
   },
   "client": {
-    "main": "./lib/client-registry.js"
+    "main": "./lib/client.js"
   }
 }
